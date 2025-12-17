@@ -1,0 +1,17 @@
+[project]
+name = "appium-ios-agent"
+version = "0.1.0"
+description = "Generic Appium agent for iOS app automation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = [
+    "Appium-Python-Client>=3.0.0",
+]
+
+[project.scripts]
+appium-agent = "appium_agent:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
